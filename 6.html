@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f5fa;
+            margin: 20px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            border: 2px solid gray;
+            padding: 8px;
+            background-color: blue;
+        }
+
+        header {
+            background-color:red;
+            color:white;
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .product {
+            width: 280px;
+            margin: 15px auto;
+            padding: 10px;
+            border: 1px solid blue;
+            background-color: yellow;
+        }
+
+        .product img {
+            width: 100%;
+            height: 170px;
+            object-fit: contain;
+            background-color: gray;
+        }
+
+        h3 {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 15px;
+            color:black;
+        }
+
+        .price {
+            color: black;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color:black;
+            text-decoration: line-through;
+            font-size: 12px;
+        }
+
+        button {
+            width: 100%;
+            padding: 9px;
+            margin-top: 10px;
+            background-color: #0878d1;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #005da8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            Amazon-Online
+        </header>
+
+        <div class="product">
+
+            
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe-tF40lEIeWlOvNX0L9GBFjSn-o66vudpnHBub2shCg&s=10" alt="Product Image">
+
+            <h3>Classic Cotton T-Shirt</h3>
+
+            <p>
+                Soft, breathable cotton.
+                Regular Fit. Available in multiple colors.
+            </p>
+
+            <span class="price">₹799</span>
+            <span class="old-price">₹1,199</span>
+
+            <button onclick="alert('Added to Cart!')">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
