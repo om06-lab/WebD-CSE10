@@ -1,0 +1,48 @@
+/* Main Container */
+.container {
+    border: 1px solid black;
+    padding: 5px;
+    width: 95%;
+    margin: 20px auto;
+    min-height: 90px;
+}
+
+/* Block Element */
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* Inline Element */
+header span {
+    display: inline;
+    color: red;
+}
+
+/* Inline-block Navigation */
+.navbar a {
+    display: inline-block;
+    background-color: lightblue;
+    color: black;
+    padding: 5px;
+    margin: 5px 2px;
+    text-decoration: none;
+}
+
+/* Float Property */
+.menu a {
+    float: left;
+    background-color: lightgreen;
+    color: black;
+    padding: 5px;
+    margin: 5px 2px;
+    text-decoration: none;
+}
+
+/* Clear Property */
+.clear {
+    clear: both;
+}
